@@ -86,7 +86,3 @@ git push -u origin <your branch name>
    But sometimes your PR might be reviewed to infinity.
 
 <p align="center"><img width=40% src="https://tenor.com/view/calculating-talking-computing-gif-15613545.gif"></p>
-
-
-# Maintainers
-Currently it is the responsibility of @pratikpatil024 to keep the quality intact and drive the vision in the proper direction of this repository.
