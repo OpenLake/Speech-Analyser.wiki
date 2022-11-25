@@ -1,4 +1,3 @@
-# PR Format Guidelines
 ## Title
 - Give a meaningful title to the PR
 - If it's in the “work in progress” state, then add [WIP] prefix
